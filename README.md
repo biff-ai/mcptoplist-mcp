@@ -1,6 +1,6 @@
 # MCP Toplist — MCP Server
 
-[MCP Toplist](https://mcptoplist.com) tracks **59,000+ Model Context Protocol servers** across all major registries and ranks them by adoption and activity. This repository documents the hosted MCP server that exposes that index to AI assistants, so an agent can find the right MCP server for any task instead of browsing directories by hand.
+[MCP Toplist](https://mcptoplist.com) tracks **100,000+ Model Context Protocol servers** across all major registries and ranks them by adoption and activity. This repository documents the hosted MCP server that exposes that index to AI assistants, so an agent can find the right MCP server for any task instead of browsing directories by hand.
 
 - **Endpoint:** `https://mcptoplist.com/mcp`
 - **Transport:** Streamable HTTP
@@ -11,7 +11,7 @@
 
 | Tool | Description |
 |---|---|
-| `search_servers` | Keyword search over 59,000+ servers by name, organization, and description — ranked by relevance and popularity |
+| `search_servers` | Keyword search over 100,000+ servers by name, organization, and description — ranked by relevance and popularity |
 | `get_server_details` | Full detail for one server: description, GitHub stars, rank, version count, and registry listings |
 
 ## Quick start
@@ -44,10 +44,10 @@ claude mcp add --transport http mcptoplist https://mcptoplist.com/mcp
 - *"What are the top browser automation MCP servers right now?"*
 - *"Compare the most popular GitHub MCP servers"*
 
-Every result carries a `mcptoplistUrl` linking to the server's live ranking page.
+Every result carries a `mcptoplistUrl` linking to the server's live ranking page, and an `auth` object saying whether it runs without setup or needs credentials.
 
 ## About the data
 
-Rankings update daily from the official MCP registry, mcp.so, PulseMCP, Smithery, Glama, npm and PyPI, with cross-registry deduplication so each server is counted once. See [mcptoplist.com](https://mcptoplist.com) for the live leaderboard, category breakdowns, and organization pages.
+Rankings update twice a day from the official MCP registry, Glama, Smithery, mcp.so and PulseMCP — deduplicated so each server is counted once — with adoption signals from GitHub, npm and PyPI. See [mcptoplist.com](https://mcptoplist.com) for the live leaderboard, category breakdowns, and organization pages.
 
 Built by [BIFF.ai](https://biff.ai).
