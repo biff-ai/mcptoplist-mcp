@@ -1,6 +1,6 @@
 # MCP Toplist — MCP Server
 
-[MCP Toplist](https://mcptoplist.com) tracks **100,000+ Model Context Protocol servers** across all major registries and ranks them by adoption and activity. This repository documents the hosted MCP server that exposes that index to AI assistants, so an agent can find the right MCP server for any task instead of browsing directories by hand.
+**Over a quarter million MCP servers tracked.** [MCP Toplist](https://mcptoplist.com) follows Model Context Protocol servers across all major registries and ranks them by adoption and activity. This repository documents the hosted MCP server that exposes that index to AI assistants, so an agent can find the right MCP server for any task instead of browsing directories by hand.
 
 - **Endpoint:** `https://mcptoplist.com/mcp`
 - **Transport:** Streamable HTTP
@@ -11,7 +11,7 @@
 
 | Tool | Description |
 |---|---|
-| `search_servers` | Keyword search over 100,000+ servers by name, organization, and description — ranked by relevance and popularity |
+| `search_servers` | Keyword search by name, organization, and description — over a quarter million MCP servers tracked, ranked by relevance and popularity |
 | `get_server_details` | Full detail for one server: description, GitHub stars, rank, version count, and registry listings |
 
 ## Quick start
